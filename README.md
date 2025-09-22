@@ -1,2 +1,2 @@
 # VMC_Bonafide
-Bonafide genreter
+Bonafide genrater
